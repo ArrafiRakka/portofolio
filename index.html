@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio — AFI</title>
+  <link rel="stylesheet" href="styles/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-text">Afi</span>
+        <span class="logo-dot"></span>
+      </div>
+      <p class="header-tagline">Full-Stack Developer</p>
+    </div>
+  </header>
+
+  <!-- ========== NAV ========== -->
+  <nav>
+    <ul class="nav-list">
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+      <li><a href="https://www.dicoding.com/users/arrafirakka/academies" target="_blank" rel="noopener" class="nav-dicoding">Profil Dicoding ↗</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== MAIN ========== -->
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="hero-label">Halo, saya</p>
+        <h1>Muhammad Arrafi Rakka</h1>
+        <p class="hero-desc">
+          Seorang full-Stack developer yang antusias membangun sebuah web yang
+          bersih, responsif, dan menyenangkan digunakan.
+        </p>
+        <div class="hero-cta">
+          <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+          <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">
+        <div class="deco-ring ring-1"></div>
+        <div class="deco-ring ring-2"></div>
+        <div class="deco-ring ring-3"></div>
+        <span class="deco-code">&lt;/&gt;</span>
+      </div>
+    </section>
+
+    <!-- ===== CONTENT AREA: article + aside ===== -->
+    <div id="content" class="content-wrapper">
+
+      <!-- ===== ARTICLE: PROYEK ===== -->
+      <article id="proyek">
+        <h2 class="section-title">Proyek Saya</h2>
+        <p class="section-desc">Beberapa proyek yang sudah saya kerjakan. Klik kartu untuk melihat detail.</p>
+
+        <div class="project-grid">
+
+          <!-- Proyek 1 — Salin blok ini untuk tambah proyek -->
+          <div class="project-card">
+            <div class="project-tag">HTML · CSS · JavaScript · PHP Native · MySQL</div>
+            <h3>SiSehat</h3>
+            <p>SiSehat adalah sistem informasi berbasis web yang dirancang untuk memudahkan pengguna untuk mengetahui tentang kesehatannya (seperti: BMI, Kalori, DLL). Dibangun menggunakan PHP Native dengan menerapkan pola arsitektur MVC (Model-View-Controller) untuk memisahkan logika bisnis, tampilan, dan data.</p>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Demo ↗</a>
+              <a href="https://github.com/ArrafiRakka/SiSehat" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+
+          <!-- Proyek 2 -->
+          <div class="project-card">
+            <div class="project-tag">HTML · CSS · JavaScript</div>
+            <h3>Birthday Web</h3>
+            <p>Deskripsi singkat proyek ini. Apa yang dibangun, teknologi apa yang dipakai, dan apa hasilnya.</p>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Demo ↗</a>
+              <a href="https://github.com/ArrafiRakka/Hehe" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+
+        </div><!-- end .project-grid -->
+      </article>
+
+      <!-- ===== ARTICLE: KEAHLIAN ===== -->
+      <article id="keahlian">
+        <h2 class="section-title">Keahlian</h2>
+        <p class="section-desc">Teknologi dan tools yang saya gunakan sehari-hari.</p>
+
+        <div class="skills-grid">
+          <!-- Tambah atau hapus skill sesuai kebutuhan -->
+          <div class="skill-item">
+            <span class="skill-icon">🌐</span>
+            <h3>HTML5</h3>
+            <p>Semantic markup, aksesibilitas, dan struktur dokumen yang baik.</p>
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">🎨</span>
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid, animasi, dan desain responsif dengan media query.</p>
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">⚡</span>
+            <h3>JavaScript</h3>
+            <p>Manipulasi DOM, event handling, dan logika interaktif.</p>
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">📱</span>
+            <h3>Responsive Design</h3>
+            <p>Mobile-first approach untuk semua ukuran layar.</p>
+          </div>
+          <!-- Tambah skill baru di sini -->
+        </div>
+      </article>
+
+      <!-- ===== ASIDE: PROFIL ===== -->
+      <aside id="tentang">
+        <div class="profile-card">
+
+          <img
+            src="images/potogw.jpeg"
+            alt="Foto profil Nama Kamu, Full-Stack Developer"
+            class="profile-photo"
+            onerror="this.src='https://placehold.co/200x200/1a1a2e/e8e0f7?text=Foto+Kamu'"
+          />
+
+          <div class="profile-info">
+            <h2>Muhammad Arrafi Rakka</h2>
+            <!-- Ganti biodata sesuai kamu -->
+            <p class="profile-role">Full-Stack Developer</p>
+            <p class="profile-bio">
+              Mahasiswa yang sedang mengembangkan skill di bidang
+              pengembangan web. Suka belajar hal baru dan membangun produk
+              digital yang berdampak bagi banyak orang.
+            </p>
+
+            <ul class="profile-detail">
+              <li><span class="detail-label">📍 Lokasi</span><span>Malang, Indonesia</span></li>
+              <li><span class="detail-label">🎓 Pendidikan</span><span>Universitas Brawijaya</span></li>
+              <li><span class="detail-label">💼 Status</span><span>Mahasiswa/Freelancer</span></li>
+            </ul>
+
+            <div class="profile-links">
+              <a href="https://www.dicoding.com/users/arrafirakka/academies" target="_blank" rel="noopener" class="profile-link dicoding-link">Dicoding ↗</a>
+              <a href="https://github.com/ArrafiRakka" target="_blank" rel="noopener" class="profile-link">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/muhammad-arrafi-rakka-b95299322/" target="_blank" rel="noopener" class="profile-link">LinkedIn ↗</a>
+            </div>
+          </div>
+
+        </div><!-- end .profile-card -->
+
+        <!-- Widget Sertifikat (opsional, hapus kalau tidak perlu) -->
+        <div class="cert-widget">
+          <h3>Sertifikat</h3>
+          <ul class="cert-list">
+            <!-- Salin <li> ini untuk tambah sertifikat -->
+            <li>
+              <span class="cert-icon">🏆</span>
+              <div>
+                <strong>Sertifikat Financial Literacy Dicoding</strong>
+                <span>Dicoding · 2025</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </aside>
+      <!-- ===== END ASIDE ===== -->
+
+    </div><!-- end #content -->
+
+    <!-- ===== KONTAK SECTION ===== -->
+    <section class="contact-section" id="kontak">
+      <h2>Hubungi Saya</h2>
+      <p>Ada proyek menarik atau sekadar ingin ngobrol? Jangan ragu untuk menghubungi saya.</p>
+      <div class="contact-links">
+        <!-- Ganti dengan email kamu -->
+        <a href="mailto:arrafirakka7@gmail.com" class="contact-item">
+          <span>✉️</span>
+          <span>arrafirakka7@gmail.com</span>
+        </a>
+        <a href="https://www.dicoding.com/users/arrafirakka/academies" target="_blank" rel="noopener" class="contact-item">
+          <span>💻</span>
+          <span>Profil Dicoding</span>
+        </a>
+        <a href="https://github.com/ArrafiRakka" target="_blank" rel="noopener" class="contact-item">
+          <span>🐙</span>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-name">Afi</p>
+      <p class="footer-copy">
+        &copy; <span id="year"></span> · Dibuat dengan HTML &amp; CSS ☕
+      </p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#hero">Atas</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#kontak">Kontak</a>
+        <!-- WAJIB: anchor ke profil Dicoding -->
+        <a href="https://www.dicoding.com/users/arrafirakka/academies" target="_blank" rel="noopener">Dicoding ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Auto-update tahun di footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
